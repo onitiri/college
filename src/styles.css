@@ -1,0 +1,3 @@
+.dashboard { padding: 20px; font-family: sans-serif; }
+.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.chart-grid { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); margin-top: 20px; }
